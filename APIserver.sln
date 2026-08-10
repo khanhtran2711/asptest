@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37027.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "APIserver", "APIserver.csproj", "{FAFE3C95-4F26-4932-83B4-0864270E6521}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FAFE3C95-4F26-4932-83B4-0864270E6521}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FAFE3C95-4F26-4932-83B4-0864270E6521}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FAFE3C95-4F26-4932-83B4-0864270E6521}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FAFE3C95-4F26-4932-83B4-0864270E6521}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2AE734B3-994D-4C86-9B26-129EEB0DB8CA}
+	EndGlobalSection
+EndGlobal
